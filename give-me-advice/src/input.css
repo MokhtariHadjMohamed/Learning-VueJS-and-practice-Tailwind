@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.form-fieldset{
+    @apply border p-4 my-8 rounded-xl bg-linear-to-r from-cyan-500 to-blue-500 text-center
+}
+
+.form-legend{
+    @apply px-4 py-2 text-xl font-bold bg-linear-to-r from-green-300 to-blue-200 rounded-2xl text-start
+}
+
+.from-label {
+    @apply px-4 py-2 text-xl font-bold block
+}
+
+.from-input {
+    @apply px-4 py-2 w-3/4 bg-white text-center text-red-300 text-2xl
+}

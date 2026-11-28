@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./src/output.css" />
+    <title>Simple project</title>
+</head>
+
+<body>
+    <page-header :title="title" :desc="desc"></page-header>
+    <main :class="{dark: isDark}">
+        <button @Click="switchMode">{{!isDark ? "light" : "dark"}}</button>
+        <section class="p-4 m-4 border-b-2 border-black">
+            <p>{{count}}</p>
+            <a class="section-link m-5 py-3 px-5 rounded-md bg-gray-700 text-gray-50" @Click="decCount">
+                decrise
+            </a>
+            <a class="section-link m-5 py-3 px-5 rounded-md bg-gray-700 text-gray-50" @Click="incCount">
+                incrise
+            </a>
+        </section>
+        <section v-for="section in sections" class="p-4 m-4 border-b-2 border-black">
+            <h1 class="text-2xl font-bold">{{section.title}}</h1>
+            <p>{{section.desc}}</p>
+        </section>
+        <section class="p-4 m-4 border-b-2 border-black">
+            <h1 class="text-2xl font-bold mb-5">Do you like it?</h1>
+            <a v-bind:href="link.url" class="section-link py-3 px-5 rounded-md bg-gray-700 text-gray-50"
+                target="_blank">{{link.name}}</a>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
