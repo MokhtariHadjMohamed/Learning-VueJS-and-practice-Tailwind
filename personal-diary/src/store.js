@@ -1,5 +1,5 @@
 import { createStore } from "vuex";
-import ItemsApi from "./api/itemsApi.js";
+import ItemsApi from "./api/ItemsApi.js";
 
 const store = createStore({
   state: {
